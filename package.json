@@ -10,13 +10,14 @@
   "dependencies": {
     "ejs": "^3.1.10",
     "express": "^4.19.2",
-    "express-session": "^1.17.3",
-    "pg": "^8.11.5"
+    "express-session": "^1.18.2",
+    "pg": "^8.16.3"
   },
   "devDependencies": {
     "@types/express": "^4.17.21",
     "@types/express-session": "^1.17.7",
     "@types/node": "^22.0.0",
+    "@types/pg": "^8.15.6",
     "ts-node-dev": "^2.0.0",
     "typescript": "^5.5.0"
   }
